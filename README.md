@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="profile.png" alt="NoUs Loop: the word NoUs and an infinity loop in neon blue on a dark brick wall" width="100%">
+  <img src="profile.png" alt="NoUs Loop Solutions banner: ON-DEVICE · PRIVATE BY DESIGN — Calm, private tools for a neurodivergent mind, with neon blue NoUs Loop lettering and an infinity loop on a dark brick wall" width="100%">
 </p>
 
 # NoUs Loop Solutions
@@ -13,7 +13,15 @@ We build calm, private tools for neurodivergent minds. They run on your own devi
 | **Nousmoji** | A calm, expressive face that shows how your day is going. | In development |
 | **NoNu-Note** | Private notes that help you remember what matters. Android first. | In development |
 | **NoUs Loop desktop** | Your local helpers on one calm screen. | In development |
-| **LASSY** | A local AI stack that sets itself up and stays out of the way. | Early |
+| [**LASSY**](https://github.com/nousloopsolutions/lassy) | A local AI stack that sets itself up and stays out of the way. | Early |
+
+## Public repositories
+
+| Repository | What it is | Status |
+| --- | --- | --- |
+| [`lassy`](https://github.com/nousloopsolutions/lassy) | A local AI stack that sets itself up. | Early |
+| [`NoUs-Social`](https://github.com/nousloopsolutions/NoUs-Social) | Brand art and campaign content for NoUs Loop. | Maintenance |
+| [`open-claw-hybrid`](https://github.com/nousloopsolutions/open-claw-hybrid) | Reference web front end for a hybrid local agent. | Not maintained |
 
 ## How we work
 
@@ -24,8 +32,13 @@ We build calm, private tools for neurodivergent minds. They run on your own devi
 
 Our products support everyday wellbeing and organization. They are not medical devices.
 
-## Contact
+## Contributing and contact
 
-Security reports: see each repository's `SECURITY.md`. For anything else, open an issue on the relevant repository.
+- **Questions, feedback, or docs fixes:** Open an issue on the relevant public repository, or see [CONTRIBUTING.md](CONTRIBUTING.md) for updates to this profile repository.
+- **Security reports:** Please do not open a public issue. Use **Report a vulnerability** on the relevant repository's **Security** tab (or check its `SECURITY.md` if present). For this repository, see [SECURITY.md](SECURITY.md).
+
+## License
+
+No license has been chosen for this repository yet. Until a `LICENSE` file is added, all rights are reserved. Please do not reuse brand artwork (`profile.png`) without permission.
 
 <sub>safety through severance/</sub>
